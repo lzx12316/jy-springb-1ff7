@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · 基于SpringBoot的在线视频教育平台的设计与实现**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/26.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/26.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -23,7 +22,7 @@
 <p>前端部分采用 Vue 集成方案，页面导航包括课程信息、个人中心、我的订单、我的地址、我的收藏等。后台管理端通过路由组织管理模块，包括 <code>/yonghu</code>、<code>/chat</code>、<code>/orders/:status</code>、<code>/jiaoshi</code>、<code>/storeup</code>、<code>/discusskechengxinxi</code>、<code>/kechengxinxi</code>、<code>/config</code>、<code>/kechengleixing</code> 等路径。</p>
 <p>后端采用 Spring Boot 构建 Web 服务，通过 Controller 层提供接口能力。核心控制器包括 <code>AddressController</code>、<code>CartController</code>、<code>ChatController</code>、<code>CommonController</code>、<code>ConfigController</code>、<code>DiscusskechengxinxiController</code>、<code>FileController</code>、<code>JiaoshiController</code>、<code>KechengleixingController</code>、<code>KechengxinxiController</code>、<code>OrdersController</code>、<code>StoreupController</code>。</p>
 <p>持久层采用 MyBatis-Plus 与 MyBatis Spring Boot 集成方式，数据库使用 MySQL，并通过 MySQL Connector Java 建立数据访问连接。安全认证与授权采用 Shiro，用于登录、会话与访问控制。公共组件依赖 <code>commons-lang3</code>、<code>validation-api</code> 等，用于通用工具处理与参数校验。</p>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <p>数据库设计围绕平台业务对象组织，主要包括用户、教师、课程信息、课程类型、订单、购物车、收藏、地址、课程评论、在线客服、系统配置等数据模块。各模块通过课程信息、用户、订单、收藏等核心业务对象建立联系，支撑前台浏览、个人中心管理与后台统一维护。</p>
 <h2>功能模块</h2>
 <h3>前台用户端功能模块</h3>
@@ -146,54 +145,54 @@
 <h2>六、功能模块截图</h2>
 <h3>前台用户端</h3>
 <h4>前台首页</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="前台首页"></a></p>
+<p><img src="images/02.jpg" alt="前台首页"></p>
 <h4>前台登录页</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="前台登录页"></a></p>
+<p><img src="images/03.jpg" alt="前台登录页"></p>
 <h4>前台注册页</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="前台注册页"></a></p>
+<p><img src="images/04.jpg" alt="前台注册页"></p>
 <h4>前台-课程信息列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="前台-课程信息列表"></a></p>
+<p><img src="images/05.jpg" alt="前台-课程信息列表"></p>
 <h4>前台-课程信息评论列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="前台-课程信息评论列表"></a></p>
+<p><img src="images/06.jpg" alt="前台-课程信息评论列表"></p>
 <h4>前台个人中心</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="前台个人中心"></a></p>
+<p><img src="images/07.jpg" alt="前台个人中心"></p>
 <h4>前台-我的地址列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="前台-我的地址列表"></a></p>
+<p><img src="images/08.jpg" alt="前台-我的地址列表"></p>
 <h4>前台-我的订单列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="前台-我的订单列表"></a></p>
+<p><img src="images/09.jpg" alt="前台-我的订单列表"></p>
 <h4>前台-我的收藏列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="前台-我的收藏列表"></a></p>
+<p><img src="images/10.jpg" alt="前台-我的收藏列表"></p>
 <h4>前台-课程信息-详情</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/11.jpg" alt="前台-课程信息-详情"></a></p>
+<p><img src="images/11.jpg" alt="前台-课程信息-详情"></p>
 <h4>前台-教师列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/12.jpg" alt="前台-教师列表"></a></p>
+<p><img src="images/12.jpg" alt="前台-教师列表"></p>
 <h4>前台-课程类型列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/13.jpg" alt="前台-课程类型列表"></a></p>
+<p><img src="images/13.jpg" alt="前台-课程类型列表"></p>
 <h4>前台-购物车列表</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/14.jpg" alt="前台-购物车列表"></a></p>
+<p><img src="images/14.jpg" alt="前台-购物车列表"></p>
 <h4>前台-课程信息评论-详情</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/15.jpg" alt="前台-课程信息评论-详情"></a></p>
+<p><img src="images/15.jpg" alt="前台-课程信息评论-详情"></p>
 <h3>后台管理端</h3>
 <h4>后台-在线客服</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/16.jpg" alt="后台-在线客服"></a></p>
+<p><img src="images/16.jpg" alt="后台-在线客服"></p>
 <h4>后台-系统配置</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/17.jpg" alt="后台-系统配置"></a></p>
+<p><img src="images/17.jpg" alt="后台-系统配置"></p>
 <h4>后台-课程信息评论</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/18.jpg" alt="后台-课程信息评论"></a></p>
+<p><img src="images/18.jpg" alt="后台-课程信息评论"></p>
 <h4>后台首页</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/19.jpg" alt="后台首页"></a></p>
+<p><img src="images/19.jpg" alt="后台首页"></p>
 <h4>后台-教师</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/20.jpg" alt="后台-教师"></a></p>
+<p><img src="images/20.jpg" alt="后台-教师"></p>
 <h4>后台-课程类型</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/21.jpg" alt="后台-课程类型"></a></p>
+<p><img src="images/21.jpg" alt="后台-课程类型"></p>
 <h4>后台-课程信息</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/22.jpg" alt="后台-课程信息"></a></p>
+<p><img src="images/22.jpg" alt="后台-课程信息"></p>
 <h4>后台-登录</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/23.jpg" alt="后台-登录"></a></p>
+<p><img src="images/23.jpg" alt="后台-登录"></p>
 <h4>后台-订单-状态</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/24.jpg" alt="后台-订单-状态"></a></p>
+<p><img src="images/24.jpg" alt="后台-订单-状态"></p>
 <h4>后台-收藏</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/25.jpg" alt="后台-收藏"></a></p>
+<p><img src="images/25.jpg" alt="后台-收藏"></p>
 
 ---
 
@@ -202,9 +201,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | 基于SpringBoot的在线视频教育平台的设计与实现 |
-| 运行截图 | 本文 25 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github](https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 25 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
